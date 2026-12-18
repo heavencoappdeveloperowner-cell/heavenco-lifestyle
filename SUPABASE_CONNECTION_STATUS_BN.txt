@@ -1,0 +1,8 @@
+HEAVENCO LIFESTYLE — Supabase সংযোগের অবস্থা
+
+এই ZIP-এ আপনার দেওয়া Supabase Project URL ও Publishable key বসানো হয়েছে।
+অ্যাপের দৃশ্যমান Login/Signup: মোবাইল নম্বর + পাসওয়ার্ড।
+Authentication backend: Supabase Email/Password with private phone-derived alias (SMS/OTP ছাড়া)।
+প্রয়োজনীয় SQL: প্রথমে supabase_setup.sql, এরপর SUPABASE_NO_OTP_MIGRATION.sql।
+Dashboard-এ Email provider ON, Confirm email OFF, Phone provider OFF রাখতে হবে।
+প্রথম Admin account তৈরি করে SQL দিয়ে role=admin করতে হবে।

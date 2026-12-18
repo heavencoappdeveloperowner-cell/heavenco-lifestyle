@@ -1,0 +1,11 @@
+Heavenco Lifestyle — লোগোসহ ইনস্টল ও ফুলস্ক্রিন
+
+১) ZIP Extract করে ভেতরের সব ফাইল ও ফোল্ডার একসঙ্গে Netlify-তে deploy করুন। শুধু index.html আপলোড করবেন না।
+২) Netlify-তে HTTPS ঠিকানায় সাইট খুলুন। Android-এ Chrome-এর ⋮ মেনু থেকে Install app নির্বাচন করুন।
+৩) Windows/macOS/Linux-এ Chrome বা Edge-এর address bar-এর Install আইকন অথবা Browser menu > Install page as app ব্যবহার করুন।
+৪) iPhone/iPad-এ Safari > Share > Add to Home Screen ব্যবহার করুন।
+৫) ইনস্টল হওয়ার পর অ্যাপটি আলাদা app window-তে খুলবে; সমর্থিত Android browser-এ fullscreen display mode ব্যবহারের চেষ্টা করবে।
+
+অ্যাপের HL লোগো আইকন, Android maskable icon, Apple touch icon এবং favicon প্যাকেজে অন্তর্ভুক্ত।
+
+নোট: ইনস্টল সুবিধা ব্রাউজার/OS সমর্থন, HTTPS, সঠিক Netlify deploy এবং browser cache-এর ওপর নির্ভর করে। deploy করার পর পুরোনো tab বন্ধ করে সাইট নতুন করে খুলুন; প্রয়োজন হলে Chrome-এর site data/cache clear করে পুনরায় চেষ্টা করুন।
